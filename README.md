@@ -4,7 +4,7 @@
 Gemini vision reads the screenshot, a rule engine runs 9 fraud checks, and the payment is matched against the shop's own bank SMS. A payment is marked **Verified** only when the money has really arrived.
 
 - **Live app:** https://payproof-topaz.vercel.app
-- **Demo video:** (link will be added after recording)
+- **Demo video:** https://www.youtube.com/playlist?list=PLXHEFVr0nY2E
 - **Developer:** Aman Kumar · [amankr.online](https://amankr.online) · [GitHub](https://github.com/armnkumar321-spec)
 
 > Built for *Assignment 8: AI-Powered Startup Replication Challenge*. Inspired by **Veridox** (UK), which raised a $6.5M seed round on 1 December 2026.
