@@ -1,0 +1,29 @@
+{
+  "name": "payproof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PayProof: an AI checker for UPI payment screenshots. Gemini vision reads the screenshot, fraud rules score it, and the payment is matched against the shop's own bank SMS.",
+  "author": "Aman Kumar",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "next": "16.5.3",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
