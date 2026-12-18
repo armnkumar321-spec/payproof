@@ -3,8 +3,8 @@
 **PayProof checks a UPI payment screenshot before a shopkeeper hands over goods.**
 Gemini vision reads the screenshot, a rule engine runs 9 fraud checks, and the payment is matched against the shop's own bank SMS. A payment is marked **Verified** only when the money has really arrived.
 
-- **Live app:** LIVE_URL
-- **Demo video:** VIDEO_URL
+- **Live app:** https://payproof-topaz.vercel.app
+- **Demo video:** (link will be added after recording)
 - **Developer:** Aman Kumar · [amankr.online](https://amankr.online) · [GitHub](https://github.com/armnkumar321-spec)
 
 > Built for *Assignment 8: AI-Powered Startup Replication Challenge*. Inspired by **Veridox** (UK), which raised a $6.5M seed round on 1 December 2026.
@@ -161,8 +161,8 @@ Tables are created automatically on the first request. `GET /api/health` shows w
 
 ## 9. Live deployment
 
-- App: LIVE_URL
-- Health check: LIVE_URL/api/health
+- App: https://payproof-topaz.vercel.app
+- Health check: https://payproof-topaz.vercel.app/api/health
 - Portfolio: [amankr.online](https://amankr.online)
 
 ## 10. Future scope
